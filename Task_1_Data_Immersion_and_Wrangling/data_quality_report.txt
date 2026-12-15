@@ -1,0 +1,42 @@
+TASK 1 — DATA IMMERSION & WRANGLING
+Practice project: Synthetic retail sales data
+
+1. Objective
+Become familiar with a sales dataset, assess its quality, clean inconsistent records, transform fields, and produce an analysis-ready dataset.
+
+2. Dataset overview
+The practice dataset contains 122 rows before cleaning and 10 original columns. It is synthetic: names and transactions are fictional and are not real customer records.
+
+3. Issues intentionally included
+• Missing customer ages and regions.
+• Two exact duplicate rows.
+• Inconsistent capitalization and extra spaces in text fields.
+• Multiple date formats.
+• A suspicious quantity value (500).
+• A negative unit price.
+
+4. Cleaning decisions
+• Removed exact duplicate rows.
+• Trimmed spaces and standardized category/name capitalization.
+• Parsed dates and standardized them to YYYY-MM-DD.
+• Treated quantities above 20, non-positive quantities, non-positive prices, and ages outside 18–100 as invalid.
+• Filled numeric missing values using medians; unit price uses product-group median.
+• Filled missing categorical values using the most frequent category.
+• Replaced blank feedback with 'No feedback'.
+
+5. Transformations
+• Customer_Age_Group was created from Customer_Age.
+• Total_Sales_INR was calculated as Quantity × Unit_Price_INR.
+
+6. Results
+Rows before cleaning: 122
+Duplicate rows removed: 2
+Rows after cleaning: 120
+Missing values remaining: 0
+Final columns: 12
+
+7. Business use
+The cleaned data can support sales by product, region, date, and channel; customer age segmentation; and revenue summaries.
+
+8. Limitations
+This is a demonstration dataset. The rules and thresholds are practice assumptions and should be confirmed with a real business/data owner before use in production.
