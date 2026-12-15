@@ -1,0 +1,123 @@
+Order_ID,Order_Date,Customer_Name,Region,Product,Quantity,Unit_Price_INR,Sales_Channel,Customer_Age,Feedback
+ORD1001,2025-11-24,Kabir,South,Laptop,1,65000,Online,26.0,Good
+ORD1002,2025-10-07,Rohan,North,Keyboard,1,1200,Online,23.0,Very good
+ORD1003,2025-04-30,Aarav,South,Keyboard,5,1200,Partner,59.0,
+ORD1004,2025-08-03,Kabir,North,Monitor,2,12000,Online,62.0,Fast delivery
+ORD1005,2025-06-24,Meera,East,Phone,3,22000,Online,,Fast delivery
+ORD1006,2025-02-19,Kabir,North,Headphones,3,2500,Partner,47.0,
+ORD1007,2025-03-05,Kabir,East,Laptop,4,65000,Partner,30.0,Good
+ORD1008,2025-01-24,Diya,South,Headphones,2,2500,Online,42.0,Average
+ORD1009,2025-08-21,Anaya,East,Phone,3,22000,Online,60.0,Average
+ORD1010,2025-02-06,Ishaan,,Mouse,5,700,Online,47.0,Fast delivery
+ORD1011,2025-05-19,Anaya,North,Phone,5,22000,Online,20.0,Average
+ORD1012,2025-07-25,Meera,East,Laptop,3,65000,Online,59.0,Fast delivery
+ORD1013,2025-07-22,Kabir,South, laptop ,4,22000,Online,65.0,
+ORD1014,2025-10-03,Rohan,West,Mouse,3,700,Retail,32.0,Very good
+ORD1015,2025-09-18,Aarav,North,Laptop,4,65000,Online,58.0,Very good
+ORD1016,2025-08-05,Rohan,West,Laptop,5,65000,Partner,47.0,
+ORD1017,2025-05-09,Diya,East,Laptop,5,65000,Partner,39.0,Good
+ORD1018,2025-05-31,Sara,North,Phone,4,22000,Partner,,Average
+ORD1019,2025-09-14,Diya,East,Keyboard,2,1200,Partner,50.0,
+ORD1020,2025-04-12,Ishaan,North,Headphones,2,2500,Partner,38.0,Fast delivery
+ORD1021,2025-01-10,Kabir,South,Headphones,1,2500,Online,33.0,
+ORD1022,2025-02-10,Sara,North,Mouse,1,700,Partner,26.0,Very good
+ORD1023,2025-09-01,Kabir,West,Phone,5,22000,Online,52.0,Very good
+ORD1024,2025-06-09,Anaya,West,Mouse,4,700,online,46.0,Good
+ORD1025,2025-05-07,Anaya,North,Laptop,2,65000,Partner,53.0,Very good
+ORD1026,2025-10-29,Diya,North,Laptop,2,65000,Online,22.0,Good
+ORD1027,2025-06-19,Meera,East,Keyboard,1,1200,Partner,49.0,Very good
+ORD1028,2025-10-04,Sara,South,Mouse,2,700,Retail,44.0,Very good
+ORD1029,2025-02-18,Rohan,East,Mouse,1,700,Retail,44.0,Fast delivery
+ORD1030,2025-01-28,Rohan,East,Laptop,1,65000,Online,33.0,Very good
+ORD1031,2025-04-08,Ishaan,West,Monitor,5,12000,Online,35.0,Fast delivery
+ORD1032,2025-05-08,Diya,North,Monitor,1,12000,Partner,52.0,Good
+ORD1033,2025-02-17,Rohan, south ,Phone,2,22000,Retail,31.0,Fast delivery
+ORD1034,2025-01-31,Aarav,West,Monitor,2,12000,Retail,47.0,Average
+ORD1035,2025-08-05,Sara,South,Mouse,5,700,Online,36.0,Very good
+ORD1036,2025-01-30,Aarav,East,Mouse,5,700,Online,21.0,
+ORD1037,2025-09-02,Ishaan,North,Keyboard,5,1200,Partner,23.0,Very good
+ORD1038,2025-02-05,Meera,West,Laptop,5,65000,Online,54.0,Very good
+ORD1039,2025-10-24,Diya,West,Laptop,5,65000,Partner,,
+ORD1040,2025-09-25,Meera,East,Headphones,3,2500,Online,34.0,Fast delivery
+ORD1041,2025-03-09,Anaya,North,Monitor,3,12000,Online,47.0,
+ORD1042,2025-10-16,Meera,East,Laptop,1,65000,Online,40.0,Good
+ORD1043,2025-05-06,Ishaan,West,Headphones,3,2500,Partner,63.0,Average
+ORD1044,2025-11-10,Kabir,North,Laptop,5,65000,Online,34.0,Good
+ORD1045,2025-02-24,Kabir,,Phone,5,22000,Partner,31.0,Average
+ORD1046,2025-04-15,Sara,East,Keyboard,3,1200,Online,23.0,Fast delivery
+ORD1047,2025-05-22,Anaya,South,Laptop,1,65000,Partner,34.0,Very good
+ORD1048,2025-08-15,Rohan,North,Mouse,5,700,Online,22.0,Very good
+ORD1049,2025-10-07,Ishaan,West,Headphones,1,2500,Online,20.0,Average
+ORD1050,2025-07-06,Meera,South,Headphones,1,2500,Partner,24.0,Average
+ORD1051,2025-10-14,Ishaan,South,Keyboard,4,1200,Online,29.0,Fast delivery
+ORD1052,2025-01-13,Anaya,West,Mouse,2,700,Partner,65.0,Very good
+ORD1053,2025-05-17,Diya,West,Mouse,2,700,Online,48.0,Very good
+ORD1054,2025-04-13,Kabir,South,Headphones,4,2500,Online,19.0,Very good
+ORD1055,2025-07-24,Diya,East,Headphones,3,2500,Retail,59.0,
+ORD1056,15/03/2025,Aarav,North,Headphones,5,2500,Retail,29.0,
+ORD1057,2025-05-16,Rohan,East,Laptop,1,65000,Partner,38.0,Fast delivery
+ORD1058,2025-11-07,Rohan,South,Laptop,5,65000,Retail,20.0,Fast delivery
+ORD1059,2025-01-01,Meera,East,Keyboard,5,1200,Retail,22.0,Average
+ORD1060,2025-11-16,Diya,East,Mouse,3,700,Partner,37.0,Fast delivery
+ORD1061,2025-06-17,Kabir,South,Mouse,4,700,Online,44.0,Fast delivery
+ORD1062,2025-03-31,Kabir,West,Keyboard,500,1200,Partner,18.0,Average
+ORD1063,2025-05-27,Anaya,West,Monitor,2,12000,Retail,46.0,Very good
+ORD1064,2025-09-19,Ishaan,North,Mouse,4,700,Retail,50.0,
+ORD1065,2025-06-21,Kabir,South,Phone,1,22000,Online,27.0,Good
+ORD1066,2025-01-24,Diya,West,Monitor,2,12000,Retail,58.0,
+ORD1067,2025-04-10,Rohan,South,Monitor,4,12000,Online,59.0,Good
+ORD1068,2025-02-24,Ishaan,West,Phone,4,22000,Online,53.0,Very good
+ORD1069,2025-03-04,Sara,East,Phone,4,22000,Retail,57.0,
+ORD1070,2025-08-07,Ishaan,West,Monitor,5,12000,Retail,34.0,Very good
+ORD1071,2025-11-23,Sara,South,Keyboard,3,1200,Retail,46.0,Good
+ORD1072,2025-05-27,Anaya,East,Headphones,2,2500,Partner,,Very good
+ORD1073,2025-03-19,Ishaan,South,Monitor,2,12000,Online,44.0,Fast delivery
+ORD1074,2025-06-19,Rohan,North,Monitor,5,12000,Online,44.0,Fast delivery
+ORD1075,2025-10-27,Rohan,West,Keyboard,1,1200,Online,40.0,Average
+ORD1076,2025-07-19,Meera,West,Keyboard,4,1200,Online,35.0,Fast delivery
+ORD1077,2025/07/21,Anaya,West,Monitor,1,12000,Partner,28.0,Fast delivery
+ORD1078,2025-03-07,Aarav,West,Keyboard,5,1200,Partner,54.0,Good
+ORD1079,2025-02-12,Sara,South,Phone,4,22000,Online,34.0,Fast delivery
+ORD1080,2025-06-17,Anaya,East,Monitor,2,12000,Retail,35.0,Fast delivery
+ORD1081,2025-05-10,Aarav,North,Monitor,1,12000,Retail,32.0,Good
+ORD1082,2025-01-21,Meera,North,Phone,1,22000,Partner,27.0,Very good
+ORD1083,2025-03-06,Diya,South,Mouse,4,700,Retail,62.0,Average
+ORD1084,2025-07-08,Diya,South,Keyboard,2,1200,Retail,24.0,
+ORD1085,2025-01-14,Rohan,West,Keyboard,3,-2500,Partner,30.0,Good
+ORD1086,2025-10-31,Kabir,North,Laptop,2,65000,Partner,20.0,Average
+ORD1087,2025-09-30,Anaya,North,Mouse,4,700,Partner,59.0,Average
+ORD1088,2025-01-07,Diya,West,Monitor,4,12000,Retail,58.0,Fast delivery
+ORD1089,2025-03-20,Kabir,,Phone,4,22000,Retail,45.0,
+ORD1090,2025-05-18,Diya,East,Phone,3,22000,Retail,33.0,Fast delivery
+ORD1091,2025-10-19,Rohan,East,Mouse,5,700,Online,49.0,Average
+ORD1092,2025-04-04,Anaya,East,Phone,4,22000,Retail,35.0,
+ORD1093,2025-05-22,Meera,North,Laptop,5,65000,Online,64.0,Fast delivery
+ORD1094,2025-09-08,Sara,West,Phone,5,22000,Retail,19.0,Good
+ORD1095,2025-05-31,Meera,East,Monitor,2,12000,Partner,55.0,Average
+ORD1096,2025-08-31,Anaya,West,Keyboard,5,1200,Partner,53.0,Average
+ORD1097,2025-06-30,Kabir,East,Headphones,4,2500,Online,25.0,Very good
+ORD1098,2025-06-11,Ishaan,South,Mouse,1,700,Online,65.0,Fast delivery
+ORD1099,2025-05-22,Kabir,North,Keyboard,5,1200,Online,36.0,Very good
+ORD1100,2025-07-04,Aarav,South,Headphones,2,2500,Retail,20.0,Good
+ORD1101,2025-10-11,Ishaan,West,Mouse,3,700,Online,18.0,
+ORD1102,2025-05-26,  Meera ,East,Monitor,4,12000,Online,21.0,Average
+ORD1103,2025-09-02,Rohan,West,Laptop,1,65000,Online,54.0,Good
+ORD1104,2025-03-19,Kabir,North,Keyboard,2,1200,Online,25.0,
+ORD1105,2025-08-02,Meera,West,Keyboard,5,1200,Retail,46.0,Average
+ORD1106,2025-10-29,Aarav,North,Headphones,4,2500,Online,58.0,Very good
+ORD1107,2025-05-16,Meera,South,Phone,1,22000,Partner,22.0,Very good
+ORD1108,2025-01-02,Sara,East,Monitor,4,12000,Online,32.0,Average
+ORD1109,2025-05-25,Meera,East,Laptop,4,65000,Partner,55.0,Very good
+ORD1110,2025-08-06,Meera,South,Keyboard,1,1200,Retail,27.0,Good
+ORD1111,2025-01-31,Kabir,West,Headphones,2,2500,Online,47.0,Average
+ORD1112,2025-07-26,Sara,West,Keyboard,3,1200,Online,56.0,Good
+ORD1113,2025-08-10,Kabir,North,Keyboard,3,1200,Online,32.0,
+ORD1114,2025-10-28,Kabir,North,Mouse,1,700,Online,48.0,
+ORD1115,2025-08-15,Rohan,West,Phone,3,22000,Online,48.0,Average
+ORD1116,2025-07-29,Diya,South,Headphones,3,2500,Retail,44.0,Fast delivery
+ORD1117,2025-05-28,Aarav,West,Keyboard,4,1200,Online,38.0,Average
+ORD1118,2025-06-15,Aarav,West,Monitor,1,12000,Retail,21.0,Very good
+ORD1119,2025-09-23,Sara,West,Keyboard,3,1200,Online,31.0,Average
+ORD1120,2025-10-09,Sara,West,Headphones,2,2500,Online,19.0,
+ORD1006,2025-02-19,Kabir,North,Headphones,3,2500,Partner,47.0,
+ORD1026,2025-10-29,Diya,North,Laptop,2,65000,Online,22.0,Good
